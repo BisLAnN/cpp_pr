@@ -1,0 +1,5 @@
+C:/Users/Bislan/Desktop/cpp_pr_1/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/Bislan/Desktop/cpp_pr_1/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Bislan/Desktop/cpp_pr_1/out/build/x64-debug/cpp_pr_1/CMakeFiles/cpp_pr_1.dir
+C:/Users/Bislan/Desktop/cpp_pr_1/out/build/x64-debug/cpp_pr_1/CMakeFiles/edit_cache.dir
+C:/Users/Bislan/Desktop/cpp_pr_1/out/build/x64-debug/cpp_pr_1/CMakeFiles/rebuild_cache.dir
